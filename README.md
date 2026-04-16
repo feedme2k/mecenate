@@ -1,9 +1,11 @@
-# Mecenate Test App
+# Mecenate
 
 React Native + Expo приложение для тестового задания Mecenate (этап 1 + этап 2):
 - экран ленты с курсорной пагинацией, pull-to-refresh, фильтрами и обработкой ошибок;
 - экран детальной публикации с лайком (анимация + haptic), комментариями и lazy load;
-- real-time обновления лайков/комментариев через WebSocket.
+- real-time обновления лайков и комментариев через WebSocket.
+
+Репозиторий: [github.com/feedme2k/mecenate](https://github.com/feedme2k/mecenate)
 
 ## Технологии
 
@@ -12,34 +14,37 @@ React Native + Expo приложение для тестового задани�
 - React Navigation
 - React Query
 - MobX
-- Reanimated 2
+- Reanimated
 
 ## Структура проекта
 
-- `mobile/` — приложение Expo
-- `mobile/src/features/feed` — лента публикаций
-- `mobile/src/features/post-detail` — детальный экран поста
-- `mobile/src/shared/api` — API-клиент и endpoint-методы
-- `mobile/src/shared/realtime` — websocket-клиент
+- `src/features/feed` — экран ленты и хуки загрузки
+- `src/features/post-detail` — экран детальной публикации
+- `src/shared/api` — API-клиент, типы и endpoint-методы
+- `src/shared/realtime` — WebSocket-клиент
+- `src/shared/state` — MobX store и провайдер состояния
+- `src/navigation` — корневой навигатор
 
 ## Быстрый старт
 
 1. Установить зависимости:
-   - `cd mobile`
    - `npm install`
-2. Создать `.env` в папке `mobile` на основе `.env.example`.
+2. Создать `.env` в корне проекта на основе `.env.example`.
 3. Запустить проект:
    - `npm run start`
-4. Открыть в Expo Go (Android/iOS) или через web/android/ios команды Expo.
+4. Открыть приложение в Expo Go (Android/iOS) или использовать:
+   - `npm run android`
+   - `npm run ios`
+   - `npm run web`
 
 ## Переменные окружения
 
-Пример в `mobile/.env.example`:
+Пример в `.env.example`:
 
 - `EXPO_PUBLIC_API_BASE_URL` — базовый URL API
-- `EXPO_PUBLIC_WS_URL` — URL websocket endpoint
+- `EXPO_PUBLIC_WS_URL` — URL WebSocket endpoint
 - `EXPO_PUBLIC_API_TOKEN` — Bearer UUID токен
 
 ## Проверка
 
-- TypeScript check: `cd mobile && npx tsc --noEmit`
+- TypeScript check: `npx tsc --noEmit`
