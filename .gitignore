@@ -1,0 +1,6 @@
+mobile/node_modules/
+mobile/.expo/
+.expo/
+mobile/dist/
+mobile/web-build/
+mobile/.env
