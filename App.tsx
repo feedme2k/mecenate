@@ -1,3 +1,8 @@
+/**
+ * Точка входа UI: порядок провайдеров важен (снаружи → внутрь):
+ * SafeArea — отступы под вырезы; StoreProvider — MobX (фильтр ленты);
+ * QueryClient — серверное состояние (React Query); Navigation — экраны и тема.
+ */
 import "react-native-gesture-handler";
 import { StatusBar } from "expo-status-bar";
 import { NavigationContainer } from "@react-navigation/native";

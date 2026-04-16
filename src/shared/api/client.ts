@@ -1,3 +1,7 @@
+/**
+ * Единый HTTP-клиент для REST API тестового бэкенда.
+ * Все запросы идут через fetch + Bearer-токен; ответы в формате Envelope (см. types.ts).
+ */
 import { env } from "../config/env";
 import { Envelope } from "./types";
 
@@ -20,6 +24,7 @@ function buildQuery(query?: Record<string, QueryValue>) {
   return params.toString() ? `?${params.toString()}` : "";
 }
 
+/** GET/POST: path без хоста, query — объект query-string параметров. */
 export async function apiRequest<T>(path: string, init?: RequestInit, query?: Record<string, QueryValue>) {
   const response = await fetch(`${env.API_BASE_URL}${path}${buildQuery(query)}`, {
     ...init,

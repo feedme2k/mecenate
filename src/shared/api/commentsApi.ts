@@ -1,3 +1,4 @@
+/** Комментарии к посту: постранично по cursor, создание через POST с телом { text }. */
 import { apiRequest } from "./client";
 import { CommentCreatedData, CommentsData } from "./types";
 

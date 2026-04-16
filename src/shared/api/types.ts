@@ -1,3 +1,7 @@
+/**
+ * DTO и обёртки ответов API (согласно OpenAPI тестового задания).
+ * Envelope — стандартный контейнер: успех с data или ошибка с error.
+ */
 export type Tier = "free" | "paid";
 export type FeedFilter = "all" | Tier;
 

@@ -1,3 +1,4 @@
+/** Точка входа Metro/Expo: Reanimated должен подключаться до остального кода. */
 import "react-native-reanimated";
 import { registerRootComponent } from 'expo';
 

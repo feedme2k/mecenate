@@ -1,3 +1,4 @@
+/** React Context над singleton rootStore — доступ к MobX из компонентов через useRootStore(). */
 import { createContext, PropsWithChildren, useContext } from "react";
 import { rootStore, RootStore } from "./rootStore";
 

@@ -7,10 +7,13 @@ React Native + Expo приложение для тестового задани�
 
 Репозиторий: [github.com/feedme2k/mecenate](https://github.com/feedme2k/mecenate)
 
+Документация по устройству приложения: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Технологии
 
 - TypeScript
 - Expo + React Native
+- @expo/vector-icons
 - React Navigation
 - React Query
 - MobX
@@ -21,9 +24,20 @@ React Native + Expo приложение для тестового задани�
 - `src/features/feed` — экран ленты и хуки загрузки
 - `src/features/post-detail` — экран детальной публикации
 - `src/shared/api` — API-клиент, типы и endpoint-методы
+- `src/shared/theme` — дизайн-токены и тема навигации
 - `src/shared/realtime` — WebSocket-клиент
 - `src/shared/state` — MobX store и провайдер состояния
 - `src/navigation` — корневой навигатор
+
+## Дизайн-система
+
+Базовые дизайн-токены лежат в `src/shared/theme/tokens.ts`:
+
+- `colors` — семантические цвета (фон, поверхности, акцент, бордеры, состояния)
+- `spacing` — единая шкала отступов
+- `radius` и `sizes` — радиусы и повторно используемые размеры UI
+- `typography` — пресеты для текста (label/body/title)
+- `appTheme` — интеграция токенов с `React Navigation`
 
 ## Быстрый старт
 

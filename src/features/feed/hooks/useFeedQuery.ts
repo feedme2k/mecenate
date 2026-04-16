@@ -1,3 +1,7 @@
+/**
+ * Лента: бесконечный список страниц по cursor (курсорная пагинация).
+ * pageParam = nextCursor предыдущей страницы; первая загрузка — без cursor.
+ */
 import { useInfiniteQuery } from "@tanstack/react-query";
 import { FeedFilter } from "../../../shared/api/types";
 import { getPosts } from "../../../shared/api/postsApi";

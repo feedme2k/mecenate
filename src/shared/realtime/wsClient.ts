@@ -1,8 +1,13 @@
+/**
+ * WebSocket к тому же стенду, что и REST (токен в query).
+ * При обрыве — экспоненциальный backoff с потолком 10 с; при размонтировании экрана — отписка.
+ */
 import { env } from "../config/env";
 import { WsEvent } from "../api/types";
 
 type Handler = (event: WsEvent) => void;
 
+/** Возвращает функцию отписки (закрыть сокет и отменить переподключение). */
 export function createWsConnection(handler: Handler) {
   let ws: WebSocket | null = null;
   let reconnectTimer: ReturnType<typeof setTimeout> | null = null;

@@ -1,3 +1,4 @@
+/** Публичные переменные Expo: задаются в корневом `.env`, иначе — дефолты тестового стенда. */
 const API_BASE_URL = process.env.EXPO_PUBLIC_API_BASE_URL ?? "https://k8s.mectest.ru/test-app";
 const WS_URL = process.env.EXPO_PUBLIC_WS_URL ?? "wss://k8s.mectest.ru/test-app/ws";
 const API_TOKEN =
